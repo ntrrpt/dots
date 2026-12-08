@@ -113,8 +113,11 @@ ExecStart=/usr/local/bin/meow --nya
 Restart=always
 RestartSec=5
 
+StandardOutput=append:/root/meow.log
+StandardError=inherit
+
 [Install]
-WantedBy=multi-user.target
+WantedBy=default.target
 EOF
 
 systemctl daemon-reload
