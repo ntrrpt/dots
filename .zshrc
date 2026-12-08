@@ -47,13 +47,6 @@ alias pro='proxychains'
 alias a='tmux attach -t main || tmux new -s main'
 alias b='byobu'
 
-ar() { aria2c --seed-time=0 --max-overall-download-limit=$1 -Z ; }
-alias ar50='ar 50M'
-alias ar40='ar 40M'
-alias ar20='ar 20M'
-alias ar10='ar 10M'
-alias  ar5='ar 5M'
-
 alias l="$LS $ARGS"
 alias ls="$LS $ARGS -l"          # preferred listing
 alias la="$LS $ARGS -al"         # all files and dirs
@@ -64,6 +57,15 @@ alias lsl="$LS $ARGS -lhFA | less"
 alias ld="$LS $ARGS -ld .*"
 alias lS="$LS $ARGS -lh -F --sort=size"
 alias lsf="$LS -lh --color=never --group-directories-first | fzy"
+
+ar() {
+    aria2c --seed-time=0 --max-overall-download-limit="${1:-10M}" -Z "${@:2}"
+}
+ar50() { ar 50M "$@"; }
+ar40() { ar 40M "$@"; }
+ar20() { ar 20M "$@"; }
+ar10() { ar 10M "$@"; }
+ar5()  { ar 5M "$@"; }
 
 sps()     { UP=- sudo python3 ~/socks5server.py 0.0.0.0 43214 ; } # https://ocv.me/dev/socks5server.py
 ff()      { find . -type f -iname '*'"$*"'*' -ls ; } # recursive ls in folder
