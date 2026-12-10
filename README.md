@@ -2,7 +2,7 @@
 ```bash
 # packages
 pkg up && pkg in \
-   openssh ffmpeg uv tmux frp zsh byobu wget git fzf rust vim micro croc eza gdu mosh nmap rsync
+   openssh ffmpeg uv tmux frp zsh byobu wget git 7zip fzf rust vim micro croc eza gdu mosh nmap rsync
 
 # omz
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
