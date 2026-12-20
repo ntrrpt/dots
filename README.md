@@ -2,7 +2,7 @@
 ```bash
 # packages
 pkg up && pkg in \
-   openssh ffmpeg uv tmux frp zsh byobu wget git 7zip fzf rust vim micro croc eza gdu mosh nmap rsync
+   openssh ffmpeg uv tmux frp zsh byobu wget git tree 7zip fzf rust vim micro croc eza gdu mosh nmap rsync
 
 # omz
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
@@ -30,7 +30,7 @@ uv tool install "copyparty" --with "pyftpdlib,pillow,mutagen" && \
 # packages / docker
 sudo apt update && \
    sudo apt upgrade -y && \
-   sudo apt install -y ca-certificates curl jq duf ffmpeg tmux zsh mc aria2 unrar-free 7zip unzip bat cron byobu btop htop pv mbuffer wget git fzf vim micro eza gdu mosh nmap rsync && \
+   sudo apt install -y ca-certificates curl jq duf ffmpeg tree tmux zsh mc aria2 unrar-free 7zip unzip bat cron byobu btop htop pv mbuffer wget git fzf vim micro eza gdu mosh nmap rsync && \
    sudo install -m 0755 -d /etc/apt/keyrings && \
    sudo curl -fsSL https://download.docker.com/linux/debian/gpg -o /etc/apt/keyrings/docker.asc && \
    sudo chmod a+r /etc/apt/keyrings/docker.asc && \
